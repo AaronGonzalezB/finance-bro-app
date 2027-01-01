@@ -53,6 +53,13 @@ Decisiones que conviene conocer:
 - `npm run build`: revisar tipos y compilar en `dist/`.
 - `npm run preview`: abrir la versión compilada.
 
+## Publicación
+
+- Dirección: https://aarongonzalezb.github.io/finance-bro-app/
+- Cada `push` a `main` ejecuta las pruebas y publica (`.github/workflows/publicar.yml`). Si fallan, sigue en línea la versión anterior.
+- El repositorio es público: todo lo que se suba, incluido este archivo, lo puede ver cualquiera.
+- Los datos están ligados a la dirección web. Si cambia, hay que guardar una copia antes y restaurarla en la nueva.
+
 ## Convenciones
 
 - Interfaz en español y de tú.
