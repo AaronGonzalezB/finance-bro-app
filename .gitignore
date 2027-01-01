@@ -1,0 +1,9 @@
+node_modules
+dist
+*.local
+.env*
+.DS_Store
+*.log
+# Copias de seguridad exportadas: contienen datos financieros reales
+finance-bro-*.json
+finance-bro-*.csv
